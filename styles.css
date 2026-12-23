@@ -1,0 +1,61 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    background: #ffffff;
+    color: #000000;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 32px 16px;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #62889d;
+    color: #000000;
+    font-size: 1rem;
+}
+
+button:hover {
+    background: #23b178;
+}
+
+#mensaje {
+    min-height: 24px;
+    margin: 20px;
+}
+
+#productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.tarjeta {
+    padding: 16px;
+    border: 1px solid #131414;
+    border-radius: 10px;
+    background: #9ad0ca;
+}
+
+.tarjeta h2 {
+    margin: 0 0 8px;
+    font-size: 1.1rem;
+}
+
+.tarjeta p {
+    margin: 4px 0;
+}
+
+.precio {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
